@@ -1,0 +1,45 @@
+# MemPalace Wing Configuration
+# Edit this file to match your projects.
+# Each wing scopes searches to a specific area of your vault.
+
+wings:
+  - name: project-one              # Replace with your project name (lowercase, hyphenated)
+    keywords:
+      - keyword1                   # Words that identify this project
+      - keyword2
+      - keyword3
+
+  - name: project-two              # Replace with second project
+    keywords:
+      - keyword1
+      - keyword2
+
+  - name: project-three            # Replace with third project
+    keywords:
+      - keyword1
+      - keyword2
+
+  - name: knowledge                # General research and learning (keep this one)
+    keywords:
+      - article
+      - paper
+      - research
+      - tutorial
+      - guide
+      - documentation
+      - book
+      - course
+
+# Search settings
+search:
+  results_limit: 10               # How many results to return
+  min_score: 0.5                  # Minimum relevance threshold (0-1)
+
+# Index settings
+index:
+  exclude_paths:
+    - .git
+    - .mempalace
+    - node_modules
+    - "*.icloud"
+    - .obsidian
